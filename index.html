@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#e60023">
+<title>SMPinSaver - Pinterest Video Downloader</title>
+<meta name="description" content="SMPinSaver helps you access Pinterest pins and download authorized MP4 video files easily.">
+<meta property="og:title" content="SMPinSaver - Pinterest Video Downloader">
+<meta property="og:description" content="SMPinSaver helps you access Pinterest pins and download authorized MP4 video files easily.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤️</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <a class="logo" href="index.html">♥ SMPinSaver</a>
+ <nav aria-label="Main"><a href="index.html">Home</a><a href="how-to.html">How to</a><a href="faq.html">FAQ</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="contact.html">Contact</a><button class="theme-btn" id="themeBtn" type="button" aria-label="Toggle dark mode">🌙</button></nav>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="content">
+  <div class="tag">✦ SIMPLE VIDEO ACCESS</div>
+  <h1>Pinterest Video <span>Downloader</span></h1>
+  <p class="subtitle">
+   Paste a Pinterest link or an authorized direct MP4 URL.
+   Preview the video and save it with a simple interface.
+  </p>
+
+  <div class="download-box">
+   <input id="videoUrl" type="url" inputmode="url" autocomplete="off"
+    placeholder="Paste your video URL here..." aria-label="Video URL">
+   <button id="pasteBtn" class="ghost" type="button">Paste</button>
+   <button id="goBtn" type="button">Continue →</button>
+  </div>
+
+  <div class="progress" id="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="bar"></div></div>
+  <div id="message" role="status" aria-live="polite">Supports authorized direct video files and Pinterest links.</div>
+
+  <div class="result" id="result">
+   <video id="player" controls playsinline preload="metadata"></video>
+   <div class="actions">
+    <button id="saveBtn" type="button">⬇ Save video</button>
+    <button id="clearBtn" class="ghost" type="button">Clear</button>
+   </div>
+   <div class="meta" id="meta"></div>
+  </div>
+
+  <div class="history" id="history">
+   <h3>Recent on this device <button class="ghost" id="clearHistory" type="button">Clear history</button></h3>
+   <ul id="historyList"></ul>
+  </div>
+ </div>
+</section>
+
+<section class="features" id="features">
+ <h2>Why Choose SMPinSaver?</h2>
+ <div class="cards">
+  <div class="card"><div class="emoji">⚡</div><h3>Fast Access</h3><p>Simple and lightweight, with live download progress.</p></div>
+  <div class="card"><div class="emoji">📱</div><h3>Mobile Friendly</h3><p>Works across mobile, tablet and desktop, with dark mode.</p></div>
+  <div class="card"><div class="emoji">🔒</div><h3>Privacy Focused</h3><p>No server, no tracking. Optional history stays on your device only.</p></div>
+  <div class="card"><div class="emoji">🎬</div><h3>Video Preview</h3><p>Preview authorized MP4 files before you save them.</p></div>
+ </div>
+</section>
+
+<section class="features" id="how">
+ <h2>How it works</h2>
+ <ol class="steps">
+  <li>Copy the link of a Pinterest pin or an MP4 URL you are allowed to download.</li>
+  <li>Paste it above and press Continue.</li>
+  <li>For direct MP4 files, preview the video and press Save video.</li>
+  <li>For Pinterest links, tap Open Pin on Pinterest to use Pinterest's own save options where permitted.</li>
+ </ol>
+</section>
+
+<section class="features" id="faq">
+ <h2>Frequently asked questions</h2>
+ <div class="faq">
+  <details><summary>Why does it say the server may not allow downloads?</summary>
+   <p>Some servers block downloads made from other websites (CORS). If that happens, use "Open in new tab" and save the video from your browser's menu.</p></details>
+  <details><summary>Is this legal?</summary>
+   <p>Download only content you own or have permission to save. Respect creators' copyright and Pinterest's Terms of Service.</p></details>
+  <details><summary>Is my history uploaded anywhere?</summary>
+   <p>No. Recent links are stored only in your browser's local storage and you can clear them at any time.</p></details>
+ </div>
+</section>
+
+<section class="features" id="about">
+ <h2>About SMPinSaver</h2>
+ <p class="about-text">
+  SMPinSaver is a simple web interface for accessing video content.
+  Always respect copyright and download only content you own
+  or have permission to save.
+ </p>
+</section>
+</main>
+<footer>
+ <p>© 2026 SMPinSaver. All rights reserved.</p>
+ <p><a href="index.html">Home</a> · <a href="how-to.html">How to</a> · <a href="faq.html">FAQ</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="contact.html">Contact</a></p>
+ <small>SMPinSaver is not affiliated with or endorsed by Pinterest. Pinterest is a trademark of Pinterest, Inc.</small>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
